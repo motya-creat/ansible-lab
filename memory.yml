@@ -1,0 +1,8 @@
+---
+- name: Configure PostgreSQL memory
+  hosts: web1
+  tasks:
+    - name: Render pg-memory.conf
+      ansible.builtin.template:
+        src: templates/pg-memory.conf.j2
+        dest: ~/pg-memory.conf

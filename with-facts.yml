@@ -1,0 +1,8 @@
+---
+- name: Measure facts gathering
+  hosts: web1
+  gather_facts: true
+  tasks:
+    - name: Constant message
+      ansible.builtin.debug:
+        msg: "Hello from playbook"
